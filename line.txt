@@ -1,0 +1,1 @@
+When a race vanishes, log each worker’s input, start time, and shared writes before editing; otherwise the bug has an alibi.
